@@ -1,4 +1,4 @@
-# 电商问数 shopkeeper-agent
+# 电商问数 YiXun-agent
 
 一个面向电商数仓的自然语言问数 Agent：用户用中文提问，系统自动检索字段、指标和字段取值，交给大模型分步推理生成 SQL，查询数据仓库后把过程和结果流式返回前端。
 
@@ -71,7 +71,7 @@ docker compose -f docker/docker-compose.yaml up -d
 | Qdrant        | `6333` |
 | Embedding     | `8081` |
 
-`docker/mysql/meta.sql` 和 `docker/mysql/dw.sql` 会在 MySQL 容器首次启动时自动初始化元数据库和示例数仓。默认数据库账号为 `shopkeeper`，密码见 `docker/docker-compose.yaml` 与 `conf/app_config.yaml`，两边需保持一致。
+`docker/mysql/meta.sql` 和 `docker/mysql/dw.sql` 会在 MySQL 容器首次启动时自动初始化元数据库和示例数仓。默认数据库账号为 `yixunagent`，密码见 `docker/docker-compose.yaml` 与 `conf/app_config.yaml`，两边需保持一致。
 
 ### 6. 构建元数据知识库
 
